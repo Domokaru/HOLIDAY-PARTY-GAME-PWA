@@ -1,0 +1,8 @@
+{
+  "name": "Holiday Party PWA",
+  "description": "PWA Holiday Game App",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
